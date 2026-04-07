@@ -1,0 +1,141 @@
+:root {
+    --text-primary: #1a1a1a;
+    --text-secondary: #4a4a4a;
+    --accent: #007bff;
+    --border-color: #e0e0e0;
+    --font-inter: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-inter);
+    color: var(--text-primary);
+    line-height: 1.5;
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+}
+
+.resume-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    padding: 60px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: -0.02em;
+}
+
+.contact-info {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.contact-info a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.social-links {
+    font-size: 0.95rem;
+}
+
+.social-links a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 1rem;
+}
+
+.item-subheader {
+    font-style: italic;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.location {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.date {
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.skills-list strong {
+    font-weight: 600;
+}
+
+.bullet-list {
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.bullet-list li {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+    .resume-wrapper {
+        box-shadow: none;
+        padding: 0;
+    }
+    .social-links a {
+        text-decoration: none;
+        color: black;
+    }
+}
